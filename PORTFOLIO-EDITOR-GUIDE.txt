@@ -1,0 +1,14 @@
+KALAATVA CREATIVES — QUICK PORTFOLIO EDITOR GUIDE
+
+1. Open the website and add ?edit=1 to the address.
+2. Click + Add project.
+3. Enter the project title, category, year and short description.
+4. Copy your artwork image into the website's assets folder.
+5. Enter the image path, for example: assets/lyfcare-packaging.jpg
+6. Click Save project. Your local preview updates immediately.
+7. When finished, click Download updated content.js.
+8. Replace the existing content.js file in the website folder with the downloaded file.
+9. Upload/redeploy the full website folder so every visitor sees the update.
+
+IMPORTANT
+The editor saves drafts only in the browser where you opened it. It does not upload images or publish changes to the public website by itself. The downloaded content.js plus your image files must be deployed to your hosting account.
